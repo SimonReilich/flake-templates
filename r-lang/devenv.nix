@@ -43,4 +43,7 @@ in
     # Custom GitHub R package
     idsstTutorials
   ];
+
+  cachix.push = "simonreilich";
+  cachix.pull = [ "simonreilich" ];
 }

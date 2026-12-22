@@ -11,4 +11,7 @@
   packages = [
     pkgs.intellij-idea
   ];
+
+  cachix.push = "simonreilich";
+  cachix.pull = [ "simonreilich" ];
 }

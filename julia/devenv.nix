@@ -10,6 +10,7 @@
     julia.enable = true;
   };
 
-  # See full reference at https://devenv.sh/reference/options/
+  cachix.push = "simonreilich";
+  cachix.pull = [ "simonreilich" ];
 }
 
